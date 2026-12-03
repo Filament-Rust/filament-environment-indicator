@@ -1,0 +1,10 @@
+[package]
+name = "filament-environment-indicator"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+rust-version = "1.99"
+description = "Show the current environment in the panel. Unofficial Filament Rust plugin."
+repository = "https://github.com/Filament-Rust/filament-environment-indicator"
+
+[dependencies]
